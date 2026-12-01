@@ -1,0 +1,10 @@
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+out/
+transcripts*
+*.tar.gz
+wallet*.json
+.makefun/
+node_modules/
